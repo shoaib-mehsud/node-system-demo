@@ -1,0 +1,22 @@
+
+[Unit]
+Description=Hello Node.js Demo Service
+After=network.target
+
+[Service]
+WorkingDirectory=/home/shoaibi/backend_devops/node-system-demo
+ExecStart=/home/shoaibi/.nvm/versions/node/v20.20.1/bin/node /home/shoaibi/backend_devops/node-system-demo/server.js
+User=shoaibi
+
+Restart=always
+RestartSec=5s
+
+Environment=PORT=3001
+
+StandardOutput=journal
+StandardError=journal
+
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target
