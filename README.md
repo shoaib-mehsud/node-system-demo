@@ -45,7 +45,7 @@ node-system-demo/
 Clone the repository.
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/shoaib-mehsud/node-system-demo
 cd node-system-demo
 ```
 
